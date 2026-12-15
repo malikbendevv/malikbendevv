@@ -38,7 +38,6 @@ With **4+ years of experience** and **90+ international clients served**, I spec
 ## 🚀 Selected Projects
 
 - **[Shippr](https://github.com/malikbendevv/Shippr)** — Backend architecture with NestJS, PostgreSQL, Prisma, RabbitMQ, and Docker.
-- **[PDF Quotation Workflow](https://github.com/malikbendevv/pdfExtraction)** — Document processing, OCR, automated quotation extraction, and email workflows.
 - **[Shippr Admin Dashboard](https://github.com/malikbendevv/Admin-dashboard---Shiprr)** — Next.js 15 dashboard with authentication, server-side data fetching, and TanStack Query.
 - **[Automated Stripe Rebilling System](https://github.com/malikbendevv/Automated-Stripe-Rebilling-System)** — Stripe-focused billing automation project.
 
