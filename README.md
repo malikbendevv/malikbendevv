@@ -7,7 +7,7 @@ I build reliable payment infrastructure, scalable backend systems, and productio
 
 With **4+ years of experience** and **90+ international clients served**, I specialize in Stripe integrations and full-stack development.
 
-## 🏅 Certification
+## 🏅 Certifications
 
 **Stripe Professional Developer** 
 
