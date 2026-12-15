@@ -1,10 +1,11 @@
 # Hi, I'm Malik Benabid
 
-### Full-Stack Software Engineer | Stripe Certified Professional Developer
+### Stripe Specialist | Full-Stack Software Engineer
+**Stripe Certified Professional Developer**
 
-I build production-ready web applications, scalable backend systems, and reliable payment infrastructure for SaaS businesses and technology teams.
+I build reliable payment infrastructure, scalable backend systems, and production-ready web applications for SaaS businesses and technology teams.
 
-With **5+ years of experience** and **90+ international clients served**, I specialize in full-stack development and Stripe integrations.
+With **4+ years of experience** and **90+ international clients served**, I specialize in Stripe integrations and full-stack development.
 
 ## 🏅 Certification
 
@@ -34,14 +35,14 @@ With **5+ years of experience** and **90+ international clients served**, I spec
 
 ## 🚀 Selected Projects
 
-- **[Shippr](https://github.com/malikbendevv/Shippr)** — Backend architecture with NestJS, PostgreSQL, Prisma, BullMQ and Docker.
+- **[Shippr](https://github.com/malikbendevv/Shippr)** — Backend architecture with NestJS, PostgreSQL, Prisma, RabbitMQ, and Docker.
 - **[PDF Quotation Workflow](https://github.com/malikbendevv/pdfExtraction)** — Document processing, OCR, automated quotation extraction, and email workflows.
 - **[Shippr Admin Dashboard](https://github.com/malikbendevv/Admin-dashboard---Shiprr)** — Next.js 15 dashboard with authentication, server-side data fetching, and TanStack Query.
 - **[Automated Stripe Rebilling System](https://github.com/malikbendevv/Automated-Stripe-Rebilling-System)** — Stripe-focused billing automation project.
 
 ## 🤝 Let's Connect
 
-- **LinkedIn:** [Malik Benabid](https://www.linkedin.com/in/mb-full-stack-web-developer/)
+- **LinkedIn:** [Malik Benabid](https://www.linkedin.com/in/freelance-react-web-developer/)
 - **Email:** [malikbendevv@gmail.com](mailto:malikbendevv@gmail.com)
 
-**Available for Full-Stack Development, Stripe Integrations, Backend Engineering, Technical Consulting, and Long-Term Collaborations.**
+**Available for Stripe Integrations, Full-Stack Development, Backend Engineering, Technical Consulting, and Long-Term Collaborations.**
