@@ -1,15 +1,39 @@
-<h1 align="center">Hi 👋, I'm Malik Benabid</h1>
-<h3 align="center">A passionate Web developer</h3>
+# Hi, I'm Malik Benabid
 
-- 💬 Ask me about **Nextjs, React , Typescript, Node js, Firebase and Stripe**
+### Full-Stack Software Engineer | Stripe Certified Professional Developer
 
-- 📫 How to reach me **malikbendevv@gmail.com**
+I build production-ready web applications, backend systems, and payment infrastructure for SaaS businesses and technology teams.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/freelance-react-web-developer/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="malik benabid" height="30" width="40" /></a>
-</p>
+**Stripe Professional Developer Certified**
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+With 4+ years of experience and 90+ international clients served, I specialize in building reliable payment systems and scalable applications.
 
+### Stripe Expertise
+
+- **Stripe Billing:** Subscriptions, recurring payments, invoicing, and billing workflows.
+- **Stripe Connect:** Marketplace payments, onboarding, transfers, and platform integrations.
+- **Stripe Tax:** Tax calculation and payment tax workflows.
+- **Stripe Webhooks:** Secure event handling, signature verification, retries, and idempotency.
+- **Payment Infrastructure:** Payment Elements, checkout flows, and backend integrations.
+
+### Technical Stack
+
+- **Frontend:** React, Next.js, TypeScript, Tailwind CSS
+- **Backend:** Node.js, NestJS, Express
+- **Databases:** PostgreSQL, MongoDB, Prisma
+- **Infrastructure:** Docker, Redis, RabbitMQ
+- **Platforms:** Stripe, Supabase, Firebase
+
+### Selected Projects
+
+- [Shippr](https://github.com/malikbendevv/Shippr) — Backend architecture with NestJS, PostgreSQL, Prisma, and RabbitMQ.
+- [PDF Quotation Workflow](https://github.com/malikbendevv/pdfExtraction) — Document processing, OCR, AI-assisted extraction, and email workflows.
+- [Shippr Admin Dashboard](https://github.com/malikbendevv/Admin-dashboard---Shiprr) — Next.js 15 dashboard with authentication and server-side data fetching.
+- [Automated Stripe Rebilling System](https://github.com/malikbendevv/Automated-Stripe-Rebilling-System) — Stripe-focused billing automation project.
+
+### Let's Connect
+
+- **LinkedIn:** [Malik Benabid](https://www.linkedin.com/in/freelance-react-web-developer/](https://www.linkedin.com/in/mb-full-stack-web-developer/)
+- **Email:** malikbendevv@gmail.com
+
+Available for Stripe integration projects, Full-Stack Development,backend engineering, technical consulting, and long-term collaborations.
