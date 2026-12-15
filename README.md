@@ -9,7 +9,7 @@ With **4+ years of experience** and **90+ international clients served**, I spec
 
 ## 🏅 Certification
 
-**Stripe Professional Developer Certification** 
+**Stripe Professional Developer** 
 
 **Stripe Professional Billing Developer**
 
